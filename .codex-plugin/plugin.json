@@ -1,0 +1,32 @@
+{
+  "name": "ccpcx",
+  "version": "0.1.0",
+  "description": "Use Claude Code from Codex for delegated coding, review, and investigation tasks.",
+  "author": {
+    "name": "mkusaka"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "delegation",
+    "developer-tools"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "CCPCX",
+    "shortDescription": "Delegate Codex work to Claude Code",
+    "longDescription": "CCPCX lets Codex invoke the local Claude Code CLI through a small adapter script, keeping prompts explicit and workspace-scoped for coding, review, and investigation tasks.",
+    "developerName": "mkusaka",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Ask Claude Code to review the current change",
+      "Delegate a focused implementation task to Claude Code"
+    ],
+    "brandColor": "#111827"
+  }
+}
